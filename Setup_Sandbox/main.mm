@@ -1,0 +1,21 @@
+//  mtl_implementation.cpp
+//#define NS_PRIVATE_IMPLEMENTATION
+//#define CA_PRIVATE_IMPLEMENTATION
+//#define MTL_PRIVATE_IMPLEMENTATION
+//#include <Foundation/Foundation.hpp>
+//#include <Metal/Metal.hpp>
+//#include <QuartzCore/QuartzCore.hpp>
+
+//  main.cpp
+#include <iostream>
+#include "Mtl_Engine.hpp"
+
+
+int main() {
+    MTLEngine engine;
+    engine.init();
+    engine.run();
+    engine.cleanup();
+
+    return 0;
+}

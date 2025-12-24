@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E46127F92EF8BBBD0018713D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E46127F82EF8BBBD0018713D /* Foundation.framework */; };
+		E46127FB2EF8BBC40018713D /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E46127FA2EF8BBC40018713D /* Metal.framework */; };
+		E46127FD2EF8BBCE0018713D /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E46127FC2EF8BBCE0018713D /* QuartzCore.framework */; };
+		E4C6AE192EF9620D00683342 /* libglfw3.a in Frameworks */ = {isa = PBXBuildFile; fileRef = E4C6AE182EF9620D00683342 /* libglfw3.a */; };
+		E4C6AE1E2EF9FC5300683342 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4C6AE1D2EF9FC5300683342 /* CoreGraphics.framework */; };
+		E4C6AE202EF9FC8300683342 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4C6AE1F2EF9FC8300683342 /* IOKit.framework */; };
+		E4C6AE222EF9FCBD00683342 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4C6AE212EF9FCBD00683342 /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		E461275A2EF8AB3E0018713D /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -20,6 +30,14 @@
 
 /* Begin PBXFileReference section */
 		E461275C2EF8AB3E0018713D /* Setup_Sandbox */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Setup_Sandbox; sourceTree = BUILT_PRODUCTS_DIR; };
+		E46127F82EF8BBBD0018713D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		E46127FA2EF8BBC40018713D /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		E46127FC2EF8BBCE0018713D /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		E46127FE2EF8FE290018713D /* libglfw.3.4.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libglfw.3.4.dylib; path = ../../../../../../opt/homebrew/Cellar/glfw/3.4/lib/libglfw.3.4.dylib; sourceTree = "<group>"; };
+		E4C6AE182EF9620D00683342 /* libglfw3.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libglfw3.a; path = ../../../../../../opt/homebrew/Cellar/glfw/3.4/lib/libglfw3.a; sourceTree = "<group>"; };
+		E4C6AE1D2EF9FC5300683342 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		E4C6AE1F2EF9FC8300683342 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		E4C6AE212EF9FCBD00683342 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -35,6 +53,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E4C6AE222EF9FCBD00683342 /* Cocoa.framework in Frameworks */,
+				E4C6AE202EF9FC8300683342 /* IOKit.framework in Frameworks */,
+				E4C6AE1E2EF9FC5300683342 /* CoreGraphics.framework in Frameworks */,
+				E4C6AE192EF9620D00683342 /* libglfw3.a in Frameworks */,
+				E46127FD2EF8BBCE0018713D /* QuartzCore.framework in Frameworks */,
+				E46127FB2EF8BBC40018713D /* Metal.framework in Frameworks */,
+				E46127F92EF8BBBD0018713D /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -45,6 +70,7 @@
 			isa = PBXGroup;
 			children = (
 				E461275E2EF8AB3E0018713D /* Setup_Sandbox */,
+				E46127F72EF8BBBD0018713D /* Frameworks */,
 				E461275D2EF8AB3E0018713D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -55,6 +81,21 @@
 				E461275C2EF8AB3E0018713D /* Setup_Sandbox */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E46127F72EF8BBBD0018713D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4C6AE212EF9FCBD00683342 /* Cocoa.framework */,
+				E4C6AE1F2EF9FC8300683342 /* IOKit.framework */,
+				E4C6AE1D2EF9FC5300683342 /* CoreGraphics.framework */,
+				E4C6AE182EF9620D00683342 /* libglfw3.a */,
+				E46127FE2EF8FE290018713D /* libglfw.3.4.dylib */,
+				E46127FC2EF8BBCE0018713D /* QuartzCore.framework */,
+				E46127FA2EF8BBC40018713D /* Metal.framework */,
+				E46127F82EF8BBBD0018713D /* Foundation.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -179,6 +220,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"/Users/hopelimb_air/Documents/NativeProjects/MetalTutorial/Setup_Sandbox/Setup_Sandbox/metal-cpp",
+					/opt/homebrew/Cellar/glfw/3.4/include,
+				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
@@ -235,6 +280,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"/Users/hopelimb_air/Documents/NativeProjects/MetalTutorial/Setup_Sandbox/Setup_Sandbox/metal-cpp",
+					/opt/homebrew/Cellar/glfw/3.4/include,
+				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
@@ -246,9 +295,14 @@
 		E46127642EF8AB3E0018713D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = JQ6W2Z5UN3;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/Cellar/glfw/3.4/lib,
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -256,9 +310,14 @@
 		E46127652EF8AB3E0018713D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = JQ6W2Z5UN3;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/Cellar/glfw/3.4/lib,
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;
